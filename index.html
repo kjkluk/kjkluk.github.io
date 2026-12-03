@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>上墙板</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #1a1a1a; 
+            color: #e0e0e0; 
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            line-height: 1.8;
+        }
+        .container {
+            max-width: 600px;
+            padding: 2rem;
+            text-align: center;
+        }
+        h1 {
+            font-size: 1.2rem;
+            font-weight: 300;
+            margin-bottom: 2rem;
+            color: #666;
+            letter-spacing: 2px;
+        }
+        p {
+            font-size: 1rem;
+            margin-bottom: 1.5rem;
+            color: #bbb;
+        }
+        .timestamp {
+            margin-top: 4rem;
+            font-size: 0.8rem;
+            color: #444;
+            font-family: monospace;
+        }
+        .card{
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>SCRATCHING BOARD</h1>
+        <p class="card">
+          欢迎使用上墙板，您制作的所有上墙都会保存到这里。点按上墙内容即可将其粘贴到耻辱柱中。使用“修改”图标可固定、添加或删除剪贴内容。轻触并按住剪贴内容即可将其戳脊梁骨。未固定戳脊梁骨的内容将于1个月之后被删除。
+        </p>
+      <quote>
+        <h2>有人说</h2>
+        <p>这是一个废弃的测试项目。</p>
+        <p>我目前的编程技术水平极低，连基础的工程化概念都没有。</p>
+        <p>我之前用幼稚的描述来掩饰自己的无能。</p>
+        <p>我写下这段话，是为了承认我现在的真实处境：<br>我处于初学者以下的水平，且缺乏持续行动的勇气。</p>
+      </quote>
+        <p>这是一个遗书项目。</p><p>唯一真实的描述：我应该<em><font color:red>去世</font></em>。<p><strong>不依赖于技术水平。</strong></p>
+        <p>学会了又能怎么样？能去运动会第一还是北大软微还是500万？就算做到了又能怎么？</p>
+        <p>
+唯一的真理：我不应该存在于这个世界。
+        </p>
+        <p style="color: red; font-weight: bold; margin-top: 2rem;">
+            这是我面对现实的第一且最后一步。
+        The first and the last step    
+        </p>
+        
+        <div class="timestamp" id="clock"></div>
+    </div>
+
+    
+
+    <script>
+        function updateClock() {
+            const now = new Date();
+            
+            const timeString = now.toLocaleTimeString('zh-CN', { hour12: false });
+            document.getElementById('clock').textContent = `[ ${timeString} ]`;
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+    </script>
+</body>
+</html>
